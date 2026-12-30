@@ -1,0 +1,11 @@
+CLT Runner:
+Imagens da "cutscene",se os  spites estiverem em um imagem , então seria possivel passar por image_index
+
+O jogo possui uma room 
+Background se move para baixo
+um objeto invocador, invoca os coletáveis e inimigos em duas poições x, uma na esquerda e outra na direita
+Se o player encostar no inimigo a room é reiniciada
+Os objetos invocados possuim uma moviemntação vertical
+Ao  apertar as setinhas <- e -> o player muda  sua posição x na room
+Os coletáveis apresentam um som ao serem coletados
+O jogo apresenta uma musica que  fica em loop
